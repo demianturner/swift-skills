@@ -1,6 +1,6 @@
 # Swift Agent Skills
 
-Focused Codex skills for Swift and The Composable Architecture (TCA) refactors. Run these commands from the project where you want to use the skills. Each install selects only the named skill for Codex; the update command refreshes that project's copy.
+Focused agent skills for Swift and The Composable Architecture (TCA) refactors, for Codex and Claude Code. Run these commands from the project where you want to use the skills. Each install selects only the named skill and installs it for both agents; drop either `--agent` flag to install for just one. The update command refreshes that project's copy.
 
 ## Model Swift domain state
 
@@ -9,7 +9,7 @@ Focused Codex skills for Swift and The Composable Architecture (TCA) refactors. 
 Install:
 
 ```sh
-npx --yes skills add https://github.com/demianturner/swift-skills --skill m23-model-swift-domain-state --agent codex --yes
+npx --yes skills add https://github.com/demianturner/swift-skills --skill m23-model-swift-domain-state --agent codex --agent claude-code --yes
 ```
 
 Update:
@@ -25,7 +25,7 @@ npx --yes skills update m23-model-swift-domain-state --project --yes
 Install:
 
 ```sh
-npx --yes skills add https://github.com/demianturner/swift-skills --skill m23-organise-tca-modules --agent codex --yes
+npx --yes skills add https://github.com/demianturner/swift-skills --skill m23-organise-tca-modules --agent codex --agent claude-code --yes
 ```
 
 Update:
@@ -41,7 +41,7 @@ npx --yes skills update m23-organise-tca-modules --project --yes
 Install:
 
 ```sh
-npx --yes skills add https://github.com/demianturner/swift-skills --skill m23-extract-swift-module --agent codex --yes
+npx --yes skills add https://github.com/demianturner/swift-skills --skill m23-extract-swift-module --agent codex --agent claude-code --yes
 ```
 
 Update:
@@ -57,7 +57,7 @@ npx --yes skills update m23-extract-swift-module --global --yes
 Install:
 
 ```sh
-npx --yes skills add https://github.com/demianturner/swift-skills --skill m23-avoid-task-detached --agent codex --yes
+npx --yes skills add https://github.com/demianturner/swift-skills --skill m23-avoid-task-detached --agent codex --agent claude-code --yes
 ```
 
 Update:
@@ -73,7 +73,7 @@ npx --yes skills update m23-avoid-task-detached --project --yes
 Install:
 
 ```sh
-npx --yes skills add https://github.com/demianturner/swift-skills --skill m23-resolve-xcode-package-state --agent codex --yes
+npx --yes skills add https://github.com/demianturner/swift-skills --skill m23-resolve-xcode-package-state --agent codex --agent claude-code --yes
 ```
 
 Update:
